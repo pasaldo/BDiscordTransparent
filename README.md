@@ -43,10 +43,11 @@ You can tweak the background image, blur intensity, transparency, and corner rou
 
 ```css
 :root {
-  --app-bg: url(YOUR_IMAGE_URL_HERE);
+  --app-bg: url(YOUR_IMAGE_URL_HERE); /*in the case you dont want it to be translucent*/
   --app-blur: 6px;
   --app-margin: 24px;
   --app-radius: 18px;
   --main-content-opacity: 0.27;
   --sidebar-opacity: 0.34;
 }
+```
