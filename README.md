@@ -12,12 +12,12 @@ A custom translucent, glassmorphism-inspired theme for **Discord** featuring fro
 ## Views & Preview
 
 ### Main Interface
-![Main View](./images/main-view.png)
+![Main View](./images/general_view.png)
 
 ### UI Components & Translucent Controls
 | Server Sidebar & Voice Badge | Call Controls & Tooltips |
 | :---: | :---: |
-| ![general view](./images/general_view.png) |
+| ![Sidebar view](./images/ServerSidebar_view.png) | ![controls view](./images/CallControlls_view.png) |
 
 
 
