@@ -6846,36 +6846,61 @@ body,
 }
 
 /* =========================================================
-   BARRA SUPERIOR DE VENTANA TRANSLÚCIDA
+   FIX DEFINITIVO: BARRA SUPERIOR Y PESTAÑAS TRANSLÚCIDAS
    ========================================================= */
 
-/* Contenedor principal de la barra superior y sus secciones */
-.titleBar_gnMEnp,
-.visual-refresh [class*="bar_"],
-.visual-refresh [class*="leading_"],
-.visual-refresh [class*="trailing_"],
-.visual-refresh [class*="winButtons_"] {
-  background-color: transparent !important;
+/* 1. Anula las variables de fondo negro de Discord en :root y .theme-dark */
+:root,
+.theme-dark,
+.visual-refresh,
+.appMount_gEkNtR {
+  --bg-overlay-app-frame: transparent !important;
+  --background-base-lowest: transparent !important;
+  --background-base-lower: transparent !important;
+  --background-base-low: transparent !important;
+  --bg-base-tertiary: transparent !important;
+  --bg-base-secondary: transparent !important;
+  --background-tertiary: transparent !important;
+}
+
+/* 2. Apunta a la barra superior real (saltando #bd-notices) y a ChannelTabs */
+.base_pog62O > [class*="bar_"],
+.base_pog62O > [class*="titleBar_"],
+[class*="bar_"][class*="titleBar_"],
+#channelTabs-container {
+  background: var(--sidebar-color) !important;
+  background-color: var(--sidebar-color) !important;
+  backdrop-filter: blur(var(--app-blur)) saturate(var(--liquid-glass-saturation)) brightness(1.1) !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+
+/* 3. Limpia el fondo negro de los bloques internos (pestañas, iconos y botones - □ ×) */
+.base_pog62O > [class*="bar_"] > div,
+.base_pog62O > [class*="bar_"] > div > div,
+.base_pog62O > [class*="bar_"] [class*="leading_"],
+.base_pog62O > [class*="bar_"] [class*="title_"],
+.base_pog62O > [class*="bar_"] [class*="trailing_"],
+.base_pog62O > [class*="bar_"] [class*="winButtons_"],
+.base_pog62O > [class*="bar_"] [class*="systemBar_"],
+#channelTabs-container .channelTabs-tabContainer,
+#channelTabs-container .channelTabs-tabNav {
   background: transparent !important;
+  background-color: transparent !important;
   box-shadow: none !important;
 }
 
-/* Fondo cristal translúcido en toda la franja superior */
-.visual-refresh .base_pog62O > [class*="bar_"],
-.titleBar_gnMEnp {
-  background-color: var(--sidebar-color) !important;
-  backdrop-filter: blur(var(--app-blur)) saturate(var(--liquid-glass-saturation)) brightness(1.1) !important;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
-}
-
-/* Pestaña activa (# general) y botones de la barra superior */
-.visual-refresh [class*="bar_"] [class*="tab_"],
-.visual-refresh [class*="bar_"] [class*="selected_"] {
+/* 4. Mantiene el efecto cristal en la pestaña activa (# general) y hovers */
+.base_pog62O > [class*="bar_"] [class*="tab_"],
+.base_pog62O > [class*="bar_"] [class*="selected_"],
+.channelTabs-tab.channelTabs-selected {
   background-color: var(--card-color) !important;
   box-shadow: var(--popout-shadow-border) !important;
+  border-radius: var(--button-radius) !important;
 }
 
-.visual-refresh [class*="bar_"] button:hover,
-.visual-refresh [class*="winButton_"]:hover {
+.base_pog62O > [class*="bar_"] button:hover,
+.base_pog62O > [class*="bar_"] [class*="winButton_"]:hover,
+.channelTabs-tab:hover {
   background-color: var(--background-modifier-hover) !important;
 }
