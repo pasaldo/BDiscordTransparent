@@ -1276,7 +1276,9 @@ body,
   inset-block-start: 20px;
   inset-inline-end: 20px;
   -webkit-mask-image: url(https://capnkitten.github.io/BetterDiscord/Themes/Material-Discord/files/icons/outline/close.svg);
+  mask-image: url(https://capnkitten.github.io/BetterDiscord/Themes/Material-Discord/files/icons/outline/close.svg);
   -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
   background-color: var(--header-secondary);
   background-image: none;
   -webkit-mask-position: center;
