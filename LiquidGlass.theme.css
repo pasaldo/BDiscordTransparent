@@ -6844,3 +6844,38 @@ body,
   color: var(--text-primary) !important;
   fill: var(--text-primary) !important;
 }
+
+/* =========================================================
+   BARRA SUPERIOR DE VENTANA TRANSLÚCIDA
+   ========================================================= */
+
+/* Contenedor principal de la barra superior y sus secciones */
+.titleBar_gnMEnp,
+.visual-refresh [class*="bar_"],
+.visual-refresh [class*="leading_"],
+.visual-refresh [class*="trailing_"],
+.visual-refresh [class*="winButtons_"] {
+  background-color: transparent !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+/* Fondo cristal translúcido en toda la franja superior */
+.visual-refresh .base_pog62O > [class*="bar_"],
+.titleBar_gnMEnp {
+  background-color: var(--sidebar-color) !important;
+  backdrop-filter: blur(var(--app-blur)) saturate(var(--liquid-glass-saturation)) brightness(1.1) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+/* Pestaña activa (# general) y botones de la barra superior */
+.visual-refresh [class*="bar_"] [class*="tab_"],
+.visual-refresh [class*="bar_"] [class*="selected_"] {
+  background-color: var(--card-color) !important;
+  box-shadow: var(--popout-shadow-border) !important;
+}
+
+.visual-refresh [class*="bar_"] button:hover,
+.visual-refresh [class*="winButton_"]:hover {
+  background-color: var(--background-modifier-hover) !important;
+}
