@@ -6846,7 +6846,7 @@ body,
 }
 
 /* =========================================================
-   FIX DEFINITIVO: BARRA SUPERIOR Y PESTAÑAS TRANSLÚCIDAS
+ BARRA SUPERIOR Y PESTAÑAS TRANSLÚCIDAS
    ========================================================= */
 
 /* 1. Anula las variables de fondo negro de Discord en :root y .theme-dark */
@@ -6903,4 +6903,77 @@ body,
 .base_pog62O > [class*="bar_"] [class*="winButton_"]:hover,
 .channelTabs-tab:hover {
   background-color: var(--background-modifier-hover) !important;
+}
+
+/* =========================================================
+   BOTÓN "UNIRSE AL CHAT DE VOZ" Y SELECCIÓN DE TEXTO MONOCROMÁTICA
+   ========================================================= */
+
+/* 1. Botón "Unirse al chat de voz" y botones principales rellenos */
+.lookFilled_hfM7yP:not(.colorRed_hfM7yP),
+.lookInverted_a299dc,
+.button_F7qvhY:not(.critical-primary_F7qvhY):not(.critical-secondary_F7qvhY):not(.icon-only_F7qvhY) {
+  --button-background: var(--card-color) !important;
+  --button-text-color: var(--text-primary) !important;
+  background-color: var(--card-color) !important;
+  color: var(--text-primary) !important;
+  box-shadow: var(--liquid-glass-shadow) !important;
+  backdrop-filter: blur(var(--popout-blur));
+}
+
+.lookFilled_hfM7yP:not(.colorRed_hfM7yP):hover,
+.lookInverted_a299dc:hover,
+.button_F7qvhY:not(.critical-primary_F7qvhY):not(.critical-secondary_F7qvhY):not(.icon-only_F7qvhY):hover {
+  --button-background: var(--card-color-hover) !important;
+  background-color: var(--card-color-hover) !important;
+  color: var(--text-strong) !important;
+}
+
+.lookFilled_hfM7yP:not(.colorRed_hfM7yP) .contents_hfM7yP,
+.lookFilled_hfM7yP:not(.colorRed_hfM7yP) .defaultColor__77578,
+.lookFilled_hfM7yP:not(.colorRed_hfM7yP) .defaultColor_e9e35f,
+.lookFilled_hfM7yP:not(.colorRed_hfM7yP) .defaultColor_MMUIw6,
+.button_F7qvhY:not(.critical-primary_F7qvhY):not(.critical-secondary_F7qvhY) .buttonChildrenWrapper_F7qvhY {
+  color: var(--text-primary) !important;
+}
+
+/* 2. Subrayado al seleccionar texto con el cursor */
+::selection,
+*::selection {
+  background: rgba(255, 255, 255, 0.26) !important;
+  color: hsl(0, 0%, 100%) !important;
+  text-shadow: none !important;
+}
+
+/* =========================================================
+   PANEL DE SALA DE VOZ VACÍA TRANSLÚCIDO (FIX CANVAS)
+   ========================================================= */
+
+/* 1. Oculta el canvas que dibuja el degradado azul animado */
+.pulseGradient_BUFBam,
+.pulseGradient_BUFBam canvas {
+  display: none !important;
+}
+
+/* 2. Vuelve transparentes la sala y su contenedor principal */
+.wrapper_hbKzX7,
+.callContainer_hbKzX7,
+.root_rTsZa_,
+.container_mBjXoo {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+}
+
+/* 3. Mantiene el botón "Unirse al chat de voz" con estilo cristal */
+.joinButton_mBjXoo .overlay-primary_F7qvhY {
+  --button-background: var(--card-color) !important;
+  --button-text-color: var(--text-primary) !important;
+  background-color: var(--card-color) !important;
+  color: var(--text-primary) !important;
+  box-shadow: var(--liquid-glass-shadow) !important;
+}
+
+.joinButton_mBjXoo .overlay-primary_F7qvhY:hover {
+  background-color: var(--card-color-hover) !important;
 }
