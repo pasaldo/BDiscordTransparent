@@ -1,6 +1,6 @@
 :root {
   /* APP ELEMENTS */
-  --app-bg: translucent;
+  --app-bg: transparent;
   --app-blur: 6px;
   --app-margin: 24px;
   --app-radius: 18px;
@@ -181,7 +181,7 @@ body,
   text-shadow: 0px 1px 2px hsla(0, 0%, 0%, 0.3);
 }
 .appMount_gEkNtR svg {
-  filter: drop-shadow(0px 1px 2px hsla(0, 0%, 0%, 0.3));
+  /* filter: drop-shadow(...) eliminado: filtro GPU en cada SVG (parpadeo/rendimiento) */
 }
 
 ::selection {
@@ -195,7 +195,6 @@ body,
   margin-inline: var(--app-margin);
   overflow: hidden;
   z-index: 1;
-  backdrop-filter: none;
 }
 
 .typeMacOS_gnMEnp + .app_YRXZu0 .layers_QbT-Jy {
@@ -213,7 +212,6 @@ body,
   border: none;
   background-color: var(--popout-color);
   box-shadow: var(--popout-shadow-border), var(--popout-shadow);
-  backdrop-filter: blur(var(--popout-blur)) saturate(var(--liquid-glass-saturation)) brightness(1.1);
   padding: 16px;
 }
 
@@ -222,7 +220,6 @@ body,
   border: none;
   background-color: transparent;
   box-shadow: var(--popout-shadow-border);
-  backdrop-filter: blur(var(--app-blur)) saturate(var(--liquid-glass-saturation)) brightness(1.1);
 }
 
 /*
@@ -296,7 +293,6 @@ body,
 }
 
 .sidebarList_pog62O {
-  backdrop-filter: none;
   border: none;
 }
 
@@ -525,7 +521,6 @@ body,
   background-color: var(--popout-color);
   border-radius: var(--popout-radius);
   border: none;
-  backdrop-filter: blur(var(--popout-blur));
 }
 .jumpToPresentBar_j9Vvzj .barButtonBase_j9Vvzj {
   color: var(--text-normal);
@@ -694,7 +689,6 @@ body,
   border: none;
   background-color: var(--popout-color);
   box-shadow: var(--popout-shadow-border), var(--popout-shadow);
-  backdrop-filter: blur(var(--popout-blur)) saturate(var(--liquid-glass-saturation)) brightness(1.1);
   padding: var(--space-4);
 }
 .toolbar_hPmUPu:before {
@@ -803,7 +797,6 @@ body,
 .buttonsContainer_N3Anbl .button_N3Anbl {
   background-color: var(--card-color);
   border-radius: var(--button-radius);
-  backdrop-filter: blur(5px);
 }
 
 /* SEARCH RESULTS -> PAGINATION */
@@ -989,7 +982,6 @@ body,
   border: none;
   background-color: var(--main-content-color);
   box-shadow: var(--popout-shadow-border), var(--popout-shadow);
-  backdrop-filter: blur(var(--popout-blur)) saturate(var(--liquid-glass-saturation)) brightness(1.1);
 }
 
 .container_FrbQJp {
@@ -1065,7 +1057,6 @@ body,
   padding: 4px !important;
   background-color: var(--sidebar-color) !important;
   border-radius: var(--app-radius);
-  backdrop-filter: blur(var(--app-blur));
 }
 
 .channelTabs-tabContainer {
@@ -1264,7 +1255,6 @@ body,
   gap: 16px;
   background-color: var(--popout-color);
   border-radius: var(--popout-radius);
-  backdrop-filter: blur(var(--popout-blur));
   box-shadow: var(--popout-shadow);
 }
 .bd-notice:first-child {
@@ -1322,7 +1312,6 @@ body,
   border: none;
   background-color: var(--popout-color);
   box-shadow: var(--popout-shadow-border), var(--popout-shadow);
-  backdrop-filter: blur(var(--popout-blur)) saturate(var(--liquid-glass-saturation)) brightness(1.1);
   margin-block-end: 0;
   overflow: hidden;
 }
@@ -1345,7 +1334,6 @@ body,
   border: none;
   background-color: var(--popout-color);
   box-shadow: var(--popout-shadow-border), var(--popout-shadow);
-  backdrop-filter: blur(var(--popout-blur)) saturate(var(--liquid-glass-saturation)) brightness(1.1);
 }
 .bd-modal-root .bd-modal-footer {
   background-color: transparent;
@@ -1867,11 +1855,9 @@ body,
   background: linear-gradient(var(--popout-color)), var(--app-bg);
   background-size: cover;
   background-position: center;
-  background-attachment: fixed;
   background-repeat: no-repeat;
   border-radius: inherit;
   box-shadow: var(--popout-shadow-border), var(--popout-shadow);
-  filter: blur(var(--popout-blur)) saturate(var(--liquid-glass-saturation)) brightness(1.1);
   pointer-events: none;
   z-index: -1;
 }
@@ -2496,7 +2482,6 @@ body,
   border: none;
   background-color: var(--popout-color);
   box-shadow: var(--popout-shadow-border), var(--popout-shadow);
-  backdrop-filter: blur(var(--popout-blur)) saturate(var(--liquid-glass-saturation)) brightness(1.1);
   padding-block: var(--space-8);
   padding-inline: var(--space-8) !important;
 }
@@ -2627,7 +2612,6 @@ body,
 .tooltip_ZDdyhE {
   background-color: var(--tooltip-color) !important;
   border-radius: var(--tooltip-radius);
-  backdrop-filter: blur(var(--popout-blur));
   z-index: 1004;
 }
 .tooltip_ZDdyhE .tooltipPointer_3_v8qp {
@@ -2938,11 +2922,9 @@ body,
   background: linear-gradient(var(--popout-color)), var(--app-bg);
   background-size: cover;
   background-position: center;
-  background-attachment: fixed;
   background-repeat: no-repeat;
   border-radius: inherit;
   box-shadow: var(--popout-shadow-border), var(--popout-shadow);
-  filter: blur(var(--popout-blur)) saturate(var(--liquid-glass-saturation)) brightness(1.1);
   pointer-events: none;
   z-index: -1;
 }
@@ -3291,7 +3273,6 @@ body,
   border: none;
   background-color: var(--popout-color);
   box-shadow: var(--popout-shadow-border), var(--popout-shadow);
-  backdrop-filter: blur(var(--popout-blur)) saturate(var(--liquid-glass-saturation)) brightness(1.1);
 }
 
 /*
@@ -3552,7 +3533,6 @@ body,
   border: none;
   background-color: var(--popout-color);
   box-shadow: var(--popout-shadow-border), var(--popout-shadow);
-  backdrop-filter: blur(var(--popout-blur)) saturate(var(--liquid-glass-saturation)) brightness(1.1);
 }
 
 .closeButton_QGyCSa {
@@ -3576,7 +3556,6 @@ body,
   border: none;
   background-color: var(--popout-color);
   box-shadow: var(--popout-shadow-border), var(--popout-shadow);
-  backdrop-filter: blur(calc(var(--popout-blur) * 1.25)) saturate(var(--liquid-glass-saturation)) brightness(1.1);
 }
 .root__KoJTP.root__9c3be {
   border-radius: var(--popout-radius);
@@ -3593,7 +3572,6 @@ body,
   border-radius: var(--popout-radius);
 }
 .root__KoJTP.popout_Xe75gx {
-  backdrop-filter: blur(var(--popout-blur));
 }
 .root__KoJTP .header__KoJTP {
   background-color: transparent;
@@ -3643,14 +3621,12 @@ body,
 
 .backdrop__78332 {
   background-color: rgba(0, 0, 0, 0.3) !important;
-  backdrop-filter: blur(calc(var(--popout-blur) * 1.4)) !important;
   opacity: 1 !important;
 }
 
 .carouselModal_7QK1F9 {
   --popout-blur: 0px;
   --popout-shadow: none;
-  backdrop-filter: blur(0px) saturate(100%) brightness(1);
 }
 
 /* MODALS -> V2 MODALS */
@@ -3659,7 +3635,6 @@ body,
   border: none;
   background-color: var(--popout-color);
   box-shadow: var(--popout-shadow-border), var(--popout-shadow);
-  backdrop-filter: blur(calc(var(--popout-blur) * 1.25)) saturate(var(--liquid-glass-saturation)) brightness(1.1);
 }
 
 /*
@@ -3792,7 +3767,6 @@ body,
 .uploadModal_TLgD1o {
   height: 100%;
   background-color: rgba(0, 0, 0, 0.75) !important;
-  backdrop-filter: blur(calc(var(--popout-blur) * 1.4));
 }
 
 .uploadDropModal_TLgD1o .inner_TLgD1o {
@@ -3877,7 +3851,6 @@ body,
   margin-inline: var(--app-margin);
   background-color: var(--main-content-color) !important;
   border-radius: var(--app-radius);
-  backdrop-filter: blur(var(--app-blur));
 }
 
 /* APP DIRECTORY -> CATEGORIES */
@@ -4158,7 +4131,6 @@ body,
 
 .backdrop_Y0eJLL {
   background: var(--popout-color);
-  backdrop-filter: blur(var(--app-blur));
 }
 
 /* SERVER DISCOVERY -> CARDS */
@@ -4209,7 +4181,6 @@ body,
   border: none;
   background-color: var(--popout-color);
   box-shadow: var(--popout-shadow-border), var(--popout-shadow);
-  backdrop-filter: blur(var(--popout-blur)) saturate(var(--liquid-glass-saturation)) brightness(1.1);
 }
 
 /*
@@ -4285,7 +4256,6 @@ body,
   border: none;
   background-color: var(--popout-color);
   box-shadow: var(--popout-shadow-border), var(--popout-shadow);
-  backdrop-filter: blur(var(--popout-blur)) saturate(var(--liquid-glass-saturation)) brightness(1.1);
 }
 
 .container_LekV6N {
@@ -4373,7 +4343,6 @@ body,
   border: none;
   background-color: var(--popout-color);
   box-shadow: var(--popout-shadow-border), var(--popout-shadow);
-  backdrop-filter: blur(var(--popout-blur)) saturate(var(--liquid-glass-saturation)) brightness(1.1);
 }
 .autocomplete_CAMiwx .wrapper_mTknAg {
   background-color: transparent;
@@ -4402,7 +4371,6 @@ body,
   background-color: var(--popout-color);
   border-radius: inherit;
   box-shadow: var(--popout-shadow-border), var(--popout-shadow);
-  backdrop-filter: blur(var(--popout-blur)) saturate(var(--liquid-glass-saturation)) brightness(1.1);
   pointer-events: none;
   z-index: -1;
 }
@@ -4447,7 +4415,6 @@ body,
   background-color: var(--popout-color);
   border-radius: inherit;
   box-shadow: var(--popout-shadow-border), var(--popout-shadow);
-  backdrop-filter: blur(var(--popout-blur)) saturate(var(--liquid-glass-saturation)) brightness(1.1);
   pointer-events: none;
   z-index: -1;
 }
@@ -4469,7 +4436,6 @@ body,
 }
 .menu_M3qk4j#image-context {
   background-color: var(--popout-color);
-  backdrop-filter: blur(var(--popout-blur));
   box-shadow: var(--popout-shadow);
 }
 .menu_M3qk4j#image-context:before {
@@ -4487,11 +4453,9 @@ body,
 }
 
 .layerContainer_VVADeK .backdrop__78332 + .layer_C_WHpX + .layer_VVADeK .menu_M3qk4j {
-  backdrop-filter: blur(var(--popout-blur));
 }
 
 .layer_VVADeK ~ .layer_VVADeK .menu_M3qk4j {
-  backdrop-filter: blur(var(--popout-blur));
 }
 
 /* CONTEXT MENU -> CHECKBOX */
@@ -4514,7 +4478,6 @@ body,
   border: none;
   background-color: var(--popout-color);
   box-shadow: var(--popout-shadow-border), var(--popout-shadow);
-  backdrop-filter: blur(var(--popout-blur)) saturate(var(--liquid-glass-saturation)) brightness(1.1);
 }
 
 .wrapper_-sZhZn:not(.emojiPickerHasTabWrapper_-sZhZn) {
@@ -4522,7 +4485,6 @@ body,
   border: none;
   background-color: var(--popout-color);
   box-shadow: var(--popout-shadow-border), var(--popout-shadow);
-  backdrop-filter: blur(var(--popout-blur)) saturate(var(--liquid-glass-saturation)) brightness(1.1);
 }
 
 /* EMOJI PICKER -> HEADER */
@@ -4545,7 +4507,6 @@ body,
   border: none;
   background-color: var(--popout-color);
   box-shadow: var(--popout-shadow-border), var(--popout-shadow);
-  backdrop-filter: blur(var(--popout-blur)) saturate(var(--liquid-glass-saturation)) brightness(1.1);
   overflow: hidden;
 }
 
@@ -4558,7 +4519,6 @@ body,
 .wrapper_kSdzCr {
   position: sticky;
   background-color: transparent;
-  backdrop-filter: blur(var(--popout-blur));
 }
 
 .inspector_1bDrGE {
@@ -4573,7 +4533,6 @@ body,
   border: none;
   background-color: var(--popout-color);
   box-shadow: var(--popout-shadow-border), var(--popout-shadow);
-  backdrop-filter: blur(var(--popout-blur)) saturate(var(--liquid-glass-saturation)) brightness(1.1);
   border-radius: 0;
   border-end-start-radius: var(--popout-radius);
 }
@@ -4685,7 +4644,6 @@ body,
   border: none;
   background-color: var(--popout-color);
   box-shadow: var(--popout-shadow-border), var(--popout-shadow);
-  backdrop-filter: blur(var(--popout-blur)) saturate(var(--liquid-glass-saturation)) brightness(1.1);
 }
 
 .popoutContentWrapper_R0WNX5,
@@ -4709,7 +4667,6 @@ body,
   border: none;
   background-color: var(--popout-color);
   box-shadow: var(--popout-shadow-border), var(--popout-shadow);
-  backdrop-filter: blur(var(--popout-blur)) saturate(var(--liquid-glass-saturation)) brightness(1.1);
 }
 
 .header_6bgemo {
@@ -4807,11 +4764,9 @@ body,
   background: linear-gradient(var(--popout-color)), var(--app-bg);
   background-size: cover;
   background-position: center;
-  background-attachment: fixed;
   background-repeat: no-repeat;
   border-radius: inherit;
   box-shadow: var(--popout-shadow-border), var(--popout-shadow);
-  filter: blur(var(--popout-blur)) saturate(var(--liquid-glass-saturation)) brightness(1.1);
   pointer-events: none;
   z-index: -1;
 }
@@ -4844,13 +4799,11 @@ body,
   border: none;
   background-color: var(--popout-color);
   box-shadow: var(--popout-shadow-border), var(--popout-shadow);
-  backdrop-filter: blur(var(--popout-blur)) saturate(var(--liquid-glass-saturation)) brightness(1.1);
 }
 .container__9497c .messagesPopoutWrap_6bgemo {
   background-color: unset;
   border-radius: unset;
   box-shadow: unset;
-  backdrop-filter: unset;
 }
 .container__9497c .wrapper_2i8Bfm {
   overflow: visible;
@@ -4872,7 +4825,6 @@ body,
   border: none;
   background-color: var(--popout-color);
   box-shadow: var(--popout-shadow-border), var(--popout-shadow);
-  backdrop-filter: blur(var(--popout-blur)) saturate(var(--liquid-glass-saturation)) brightness(1.1);
 }
 
 /*
@@ -4913,7 +4865,6 @@ body,
   border: none;
   background-color: var(--popout-color);
   box-shadow: var(--popout-shadow-border), var(--popout-shadow);
-  backdrop-filter: blur(var(--popout-blur)) saturate(var(--liquid-glass-saturation)) brightness(1.1);
 }
 
 .key_dMUH0f {
@@ -4956,7 +4907,6 @@ body,
   background-color: var(--popout-color);
   border-radius: var(--popout-radius);
   opacity: 1;
-  backdrop-filter: blur(var(--popout-blur));
 }
 
 .soundButton_N99eHz {
@@ -5024,7 +4974,6 @@ body,
   border: none;
   background-color: var(--popout-color);
   box-shadow: var(--popout-shadow-border), var(--popout-shadow);
-  backdrop-filter: blur(var(--popout-blur)) saturate(var(--liquid-glass-saturation)) brightness(1.1);
 }
 
 .topicsDropdownBase_j9Vvzj {
@@ -5042,11 +4991,9 @@ body,
   background: linear-gradient(var(--popout-color)), var(--app-bg);
   background-size: cover;
   background-position: center;
-  background-attachment: fixed;
   background-repeat: no-repeat;
   border-radius: inherit;
   box-shadow: var(--popout-shadow-border), var(--popout-shadow);
-  filter: blur(var(--popout-blur)) saturate(var(--liquid-glass-saturation)) brightness(1.1);
   pointer-events: none;
   z-index: -1;
 }
@@ -5068,7 +5015,6 @@ body,
   border: none;
   background-color: var(--popout-color);
   box-shadow: var(--popout-shadow-border), var(--popout-shadow);
-  backdrop-filter: blur(var(--popout-blur)) saturate(var(--liquid-glass-saturation)) brightness(1.1);
 }
 .container_c0tu5x .header_c0tu5x {
   background-color: transparent;
@@ -5096,7 +5042,6 @@ body,
   border: none;
   background-color: var(--popout-color);
   box-shadow: var(--popout-shadow-border), var(--popout-shadow);
-  backdrop-filter: blur(var(--popout-blur)) saturate(var(--liquid-glass-saturation)) brightness(1.1);
 }
 .popout_j5xNzb .row_j5xNzb {
   border-radius: var(--list-item-radius);
@@ -5153,7 +5098,6 @@ body,
   border: none;
   background-color: var(--popout-color);
   box-shadow: var(--popout-shadow-border), var(--popout-shadow);
-  backdrop-filter: blur(var(--popout-blur)) saturate(var(--liquid-glass-saturation)) brightness(1.1);
 }
 
 .outer_P1YEjQ {
@@ -5227,7 +5171,6 @@ body,
 }
 
 .inner_rmCN9_ {
-  backdrop-filter: blur(var(--popout-blur));
 }
 
 .custom-theme-background .menu_M3qk4j {
@@ -5748,16 +5691,13 @@ body,
   background: linear-gradient(var(--popout-color)), var(--app-bg);
   background-size: cover;
   background-position: center;
-  background-attachment: fixed;
   background-repeat: no-repeat;
   border-radius: inherit;
   box-shadow: var(--popout-shadow-border);
-  filter: blur(var(--popout-blur)) saturate(var(--liquid-glass-saturation)) brightness(1.1);
   pointer-events: none;
   z-index: -1;
 }
 .header_tLZg6c.stickyHeaderElevated_tLZg6c::before {
-  filter: blur(var(--app-blur)) saturate(100%) brightness(1);
 }
 
 .titleContainer_7NrAL2 {
@@ -6454,7 +6394,6 @@ body,
   border: none;
   background-color: var(--popout-color);
   box-shadow: var(--popout-shadow-border), var(--popout-shadow);
-  backdrop-filter: blur(var(--popout-blur)) saturate(var(--liquid-glass-saturation)) brightness(1.1);
 }
 
 .contentRegionScroller_jnk11m {
@@ -6477,7 +6416,6 @@ body,
 
 .scrim_od1dl1 {
   background-color: transparent;
-  backdrop-filter: blur(5px);
 }
 
 /*
@@ -6490,7 +6428,6 @@ body,
   border: none;
   background-color: var(--popout-color);
   box-shadow: var(--popout-shadow-border), var(--popout-shadow);
-  backdrop-filter: blur(var(--popout-blur)) saturate(var(--liquid-glass-saturation)) brightness(1.1);
   margin-block-start: var(--custom-app-top-bar-height);
 }
 
@@ -6563,7 +6500,6 @@ body,
   border: none;
   background-color: var(--card-color);
   box-shadow: var(--popout-shadow-border);
-  backdrop-filter: blur(0px) saturate(var(--liquid-glass-saturation)) brightness(1.1);
 }
 .productCardContainer_UGbKo5:hover {
   inset-block-start: unset;
@@ -6643,7 +6579,6 @@ body,
 /* Insignia de voz activa sobre el icono del servidor */
 .iconBadge_rwEpIL.participating__64cf0 {
   background-color: var(--popout-color) !important;
-  backdrop-filter: blur(var(--popout-blur));
   box-shadow: var(--popout-shadow-border);
 }
 
@@ -6696,7 +6631,6 @@ body,
   color: var(--text-primary) !important;
   border: none !important;
   box-shadow: var(--popout-shadow-border), var(--popout-shadow) !important;
-  backdrop-filter: blur(var(--popout-blur)) saturate(var(--liquid-glass-saturation)) brightness(1.1) !important;
 }
 
 .tooltip_ZDdyhE .tooltipPointer_3_v8qp {
@@ -6727,7 +6661,6 @@ body,
   background-color: var(--popout-color) !important;
   color: var(--text-primary) !important;
   box-shadow: var(--popout-shadow-border) !important;
-  backdrop-filter: blur(var(--popout-blur));
 }
 
 .folderPreviewWrapper_RTMSuZ[style*="background-color"] {
@@ -6737,7 +6670,6 @@ body,
 .newMessagesBar_j9Vvzj {
   background-color: var(--popout-color) !important;
   box-shadow: var(--popout-shadow-border), var(--popout-shadow) !important;
-  backdrop-filter: blur(var(--popout-blur));
 }
 
 .newMessagesBar_j9Vvzj .barButtonBase_j9Vvzj,
@@ -6835,7 +6767,6 @@ body,
 .iconBadge_rwEpIL.participating__64cf0 {
   background-color: var(--popout-color) !important;
   color: var(--text-primary) !important;
-  backdrop-filter: blur(var(--popout-blur));
   box-shadow: var(--popout-shadow-border);
 }
 
@@ -6872,7 +6803,6 @@ body,
 #channelTabs-container {
   background: var(--sidebar-color) !important;
   background-color: var(--sidebar-color) !important;
-  backdrop-filter: blur(var(--app-blur)) saturate(var(--liquid-glass-saturation)) brightness(1.1) !important;
   box-shadow: none !important;
   border: none !important;
 }
@@ -6920,7 +6850,6 @@ body,
   background-color: var(--card-color) !important;
   color: var(--text-primary) !important;
   box-shadow: var(--liquid-glass-shadow) !important;
-  backdrop-filter: blur(var(--popout-blur));
 }
 
 .lookFilled_hfM7yP:not(.colorRed_hfM7yP):hover,
@@ -6979,3 +6908,24 @@ body,
 .joinButton_mBjXoo .overlay-primary_F7qvhY:hover {
   background-color: var(--card-color-hover) !important;
 }
+/* =========================================================
+   FIX LINUX / WAYLAND (Hyprland + Electron con ventana transparente)
+   ---------------------------------------------------------
+   Causa del parpadeo: el tema usaba 60 declaraciones
+   backdrop-filter sobre una ventana transparente. En Wayland,
+   Chromium/Electron no puede usar backdrop-filter sobre una
+   superficie transparente sin provocar repintados/parpadeo
+   constante en cada zona afectada. Ademas habia pseudo-elementos
+   de fondo a tamano completo con filter: blur() y
+   background-attachment: fixed, y drop-shadow en todos los SVG.
+   ---------------------------------------------------------
+   - Se eliminaron todos los backdrop-filter (el desenfoque real
+     del escritorio debe hacerlo el compositor, no CSS).
+   - Se eliminaron los filter: blur() de pseudo-elementos y
+     background-attachment: fixed.
+   - --app-bg: translucent (valor no valido) -> transparent.
+   ---------------------------------------------------------
+   Para desenfoque real detras de Discord en Hyprland (opcional):
+   agrega DESPUES de la regla global no_blur en rules.lua:
+   hl.window_rule({ match = { class = "^(discord|Discord)$" }, blur = true })
+   ========================================================= */
